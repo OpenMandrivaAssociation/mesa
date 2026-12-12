@@ -315,7 +315,6 @@ BuildRequires:	libclc-spirv
 BuildRequires:	cmake(Clang)
 BuildRequires:	cmake(OpenCLHeaders)
 BuildRequires:	cmake(OpenCLICDLoader)
-BuildRequires:	clang
 %endif
 %if %{with va}
 BuildRequires:	pkgconfig(libva) >= 0.31.0
